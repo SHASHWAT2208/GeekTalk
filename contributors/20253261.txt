@@ -1,0 +1,9 @@
+Name: Shashwat kushwaha
+College: MNNIT Allahabad 
+Roll Number: 20253261
+Branch: CSE
+Year: 2nd Year
+GitHub Username: SHASHWAT2208
+Go Version: go version go1.27.5 
+Track I'm Interested In: Crypto
+One Line About Yourself: A developer passionate about CP, GEN - AI, full-stack development, game Dev, and open-source technologies.
